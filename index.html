@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Halden Peaks Residences</title>
+    <meta name="description" content="Halden Peaks - Luxury alpine residence tower scroll-driven elevator ride experience." />
+    <meta property="og:title" content="Halden Peaks Residences" />
+    <meta property="og:description" content="Halden Peaks - Luxury alpine residence tower scroll-driven elevator ride experience." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Playfair+Display:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- 1. Stage -->
+    <div id="stage">
+      <div class="layer" data-k="0">
+        <img
+          alt=""
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261213_152412_901ef06a-c597-4535-8085-8ac8a08beb68.png&w=2400&q=85"
+        />
+      </div>
+      <div class="layer" data-k="1">
+        <img
+          alt=""
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261213_152503_26bcfbd7-42a8-4f87-86dd-382db13582c7.png&w=2400&q=85"
+        />
+      </div>
+      <div class="layer" data-k="2">
+        <img
+          alt=""
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261213_152602_97a67783-cae7-4c36-b3ae-458e4c6949a0.png&w=2400&q=85"
+        />
+      </div>
+      <div class="layer" data-k="3">
+        <img
+          alt=""
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261213_152505_d2b56638-548d-4a55-8c4b-aac2d9bdf57e.png&w=2400&q=85"
+        />
+      </div>
+      <div class="layer" data-k="4">
+        <img
+          alt=""
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261213_155001_c4056915-14ea-4636-9e7e-05c4fbf296a9.png&w=2400&q=85"
+        />
+      </div>
+      <div class="layer" data-k="5">
+        <img
+          alt=""
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261213_152652_cbe78d90-364b-4c1e-869a-817819435823.png&w=2400&q=85"
+        />
+      </div>
+      <div class="layer" data-k="6">
+        <img
+          alt=""
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261213_152510_24a549a4-c8ef-4000-88b8-059e24f5d0ed.png&w=2400&q=85"
+        />
+      </div>
+      <canvas id="flight"></canvas>
+      <div id="trace"></div>
+      <div id="shade"></div>
+    </div>
+
+    <!-- 2. UI Overlay -->
+    <div id="ui">
+      <!-- Util Row -->
+      <div class="util ld">
+        <span>Luxury Alpine Living</span>
+        <div class="ic">
+          <svg class="u-icon" viewBox="0 0 20 20" aria-label="Search">
+            <circle cx="8.5" cy="8.5" r="6" />
+            <path d="M13 13l5 5" />
+          </svg>
+          <svg class="u-icon" viewBox="0 0 20 20" aria-label="Account">
+            <circle cx="10" cy="6.5" r="3.5" />
+            <path d="M3 18c1-4 4-6 7-6s6 2 7 6" />
+          </svg>
+          <div class="lang">
+            <svg class="u-icon" viewBox="0 0 20 20">
+              <circle cx="10" cy="10" r="8" />
+              <path d="M2 10h16M10 2c3 3 3 13 0 16M10 2c-3 3-3 13 0 16" />
+            </svg>
+            <span>EN</span>
+            <svg viewBox="0 0 20 20" style="width:calc(10 * var(--u));height:calc(10 * var(--u));stroke:#fff;stroke-width:1.6;fill:none;">
+              <path d="M4 7l6 6 6-6" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Navigation -->
+      <nav class="main ld">
+        <a href="#architecture" class="brand"><b>HALDEN PEAKS</b></a>
+        <div class="links">
+          <a href="#chalets" class="on">Chalets</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#location">Location</a>
+          <a href="#gallery">Gallery</a>
+        </div>
+        <a href="#book" class="book">BOOK A VIEWING</a>
+        <button class="burger" aria-label="Menu">
+          <i></i>
+          <i></i>
+          <i></i>
+        </button>
+      </nav>
+
+      <!-- Hero Copy -->
+      <div class="hero">
+        <div id="heroIn" class="ld">
+          <div class="eyebrow">Upper Valley</div>
+          <h1 class="h1">LIVE ABOVE THE PINES.</h1>
+        </div>
+      </div>
+
+      <!-- Hero Dots -->
+      <div class="dots">
+        <div class="dot-item"></div>
+        <div class="dot-item on"></div>
+        <div class="dot-item"></div>
+      </div>
+
+      <!-- Explore Button -->
+      <a href="#chalets" class="explore">EXPLORE THE CHALETS</a>
+
+      <!-- Round Floor Plans Button -->
+      <a href="#chalets" class="round ld" aria-label="Floor plans">
+        <i></i>
+        <i></i>
+        <i></i>
+      </a>
+
+      <!-- Altitude Rail -->
+      <div id="rail" class="rail ld">
+        <div class="top">02</div>
+        <div class="line"></div>
+        <div class="word">ALTITUDE</div>
+        <div class="dot"></div>
+        <div id="railLab" class="lab">
+          <span>01</span>
+        </div>
+        <div id="stat" class="stat">
+          245 m²
+          <small>INTERIOR</small>
+        </div>
+      </div>
+
+      <!-- Floor Counter -->
+      <div id="counter" class="counter ld">
+        <div id="cSm" class="sm">
+          <span>VALLEY LEVEL</span>
+        </div>
+        <div class="big">
+          <span id="cWord" class="bigword">GROUND FLOOR</span>
+          <div id="cNum" class="num">
+            <span>01</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Caption -->
+      <div id="info" class="info">
+        <svg viewBox="0 0 10 14">
+          <path d="M8 1L2 7l6 6" />
+        </svg>
+        <span id="infoT">24/7 SKI VALET</span>
+      </div>
+
+      <!-- Dashes -->
+      <div id="dashes" class="dashes">
+        <i class="on"></i>
+        <i></i>
+        <i></i>
+        <i></i>
+        <i></i>
+      </div>
+
+      <!-- Residence Caption -->
+      <div id="resi" class="resi">THREE-BEDROOM RESIDENCE</div>
+
+      <!-- Golden Hour Timeline -->
+      <div id="tl" class="tl">
+        <div class="ln"></div>
+        <div class="tk" style="left:0%"><span class="tt">16:00</span></div>
+        <div class="tk" style="left:33.333%"><span class="tt">17:30</span></div>
+        <div class="tk" style="left:66.667%"><span class="tt">19:00</span></div>
+        <div class="tk" style="left:100%"><span class="tt">20:30</span></div>
+        <div id="scrub"></div>
+        <div id="now">16:00 · GOLDEN HOUR</div>
+      </div>
+
+      <!-- Scene Tags -->
+      <div class="tag" data-k="1" data-u=".305" data-v=".70" data-in="2.15" data-out="2.62">
+        <span>PRIVATE ARRIVAL</span>
+        <i></i>
+        <b></b>
+      </div>
+      <div class="tag" data-k="1" data-u=".74" data-v=".66" data-in="2.25" data-out="2.62">
+        <span>24/7 SKI VALET</span>
+        <i></i>
+        <b></b>
+      </div>
+      <div class="tag" data-k="2" data-u=".14" data-v=".62" data-in="3.72" data-out="4.32">
+        <span>FIRESIDE BAR</span>
+        <i></i>
+        <b></b>
+      </div>
+      <div class="tag" data-k="2" data-u=".50" data-v=".62" data-in="3.86" data-out="4.32">
+        <span>CONCIERGE</span>
+        <i></i>
+        <b></b>
+      </div>
+      <div class="tag" data-k="2" data-u=".85" data-v=".70" data-in="4.0" data-out="4.32">
+        <span>RESIDENTS' LOUNGE</span>
+        <i></i>
+        <b></b>
+      </div>
+      <div class="tag" data-k="3" data-u=".55" data-v=".42" data-in="5.8" data-out="6.45">
+        <span>32 · RESIDENCE</span>
+        <i></i>
+        <b></b>
+      </div>
+      <div class="tag" data-k="4" data-u=".55" data-v=".40" data-in="7.52" data-out="8.0">
+        <span>PANORAMIC RESIDENCE</span>
+        <i></i>
+        <b></b>
+      </div>
+      <div class="tag" data-k="5" data-u=".38" data-v=".80" data-in="8.72" data-out="9.02">
+        <span>INFINITY POOL</span>
+        <i></i>
+        <b></b>
+      </div>
+      <div class="tag" data-k="5" data-u=".84" data-v=".62" data-in="8.8" data-out="9.02">
+        <span>PRIVATE DINING</span>
+        <i></i>
+        <b></b>
+      </div>
+
+      <!-- Finale -->
+      <div id="finale">
+        <div class="fin">
+          <div class="eyebrow fx">Summit Level</div>
+          <h2 class="h1 fx">WAKE ABOVE<br />THE CLOUDS.</h2>
+          <p class="fx">Forty-eight floors of timber, glass and alpine light.</p>
+          <a href="#book" class="pv fx">BOOK A PRIVATE VIEWING</a>
+        </div>
+        <div class="fcta fx">
+          <a href="#chalets" class="solid">EXPLORE THE CHALETS</a>
+          <a href="#tour" class="ghost">VIRTUAL TOUR</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Scroll Height Track -->
+    <div id="scroller"></div>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

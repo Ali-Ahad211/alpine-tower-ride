@@ -1,0 +1,6 @@
+{
+  "name": "Halden Peaks Residences",
+  "description": "Halden Peaks - Luxury alpine residence tower scroll-driven elevator ride experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
